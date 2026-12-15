@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小米桌面增强</string>
+    <string name="app_subtitle">HyperOS / MIUI 桌面 · 双开图标与抽屉增强</string>
+    <string name="xposed_description">美化 HyperOS / MIUI 桌面双开图标左下角的角标，并可增强桌面抽屉与启动行为，仅影响 com.miui.home。</string>
+
+    <string name="status_connected">已激活</string>
+    <string name="status_disconnected">未激活</string>
+    <string name="status_detail_connected">配置已同步到 LSPosed</string>
+    <string name="status_detail_disconnected">未连接 LSPosed</string>
+    <string name="api_format">API %1$d</string>
+    <string name="api_none">API -</string>
+
+    <string name="section_style">角标样式</string>
+    <string name="enable_title">启用角标美化</string>
+    <string name="enable_summary">关闭后恢复系统默认角标</string>
+
+    <string name="mode_hidden_title">隐藏角标</string>
+    <string name="mode_hidden_summary">与普通图标完全一致</string>
+    <string name="mode_glass_title">白色玻璃</string>
+    <string name="mode_glass_summary">沿图标左下圆角的一段白色玻璃弧</string>
+    <string name="mode_frost_title">清透磨砂</string>
+    <string name="mode_frost_summary">更细更透的磨砂白边</string>
+    <string name="mode_dim_title">缩小淡化</string>
+    <string name="mode_dim_summary">保留原标识，缩小淡化</string>
+
+    <string name="section_about">关于</string>
+    <string name="about_entry_summary">版本与鸣谢</string>
+    <string name="about_back">返回</string>
+    <string name="about_section_version">版本</string>
+    <string name="about_version_label">模块版本</string>
+    <string name="about_host_label">目标应用</string>
+    <string name="about_host_value">MIUI 桌面（com.miui.home）</string>
+    <string name="about_adapted_label">适配版本</string>
+    <string name="about_adapted_value">HyperOS 3.0（Android 16，其他版本自测）</string>
+    <string name="about_project_title">项目主页</string>
+    <string name="about_project_summary">开发者仓库主页</string>
+    <string name="about_donate_title">捐赠</string>
+    <string name="about_donate_summary">打赏支持开发者更新动力</string>
+    <string name="about_section_credits">鸣谢</string>
+    <string name="about_credit_hyperceiler_summary">Make HyperOS Great Again!</string>
+    <string name="about_credit_lsposed_summary">提供模块框架与作用域管理</string>
+    <string name="about_link_failed">未找到可打开链接的应用</string>
+
+    <string name="section_drawer">抽屉</string>
+    <string name="drawer_all_title">移除「全部」分页</string>
+    <string name="drawer_all_summary">移除抽屉应用分组里的「全部」页</string>
+    <string name="drawer_editor_title">移除「编辑」按钮</string>
+    <string name="drawer_editor_summary">隐藏抽屉应用分页的「编辑」按钮</string>
+    <string name="drawer_pinyin_title">按拼音顺序排列</string>
+    <string name="drawer_pinyin_summary">非简体中文语言时，抽屉内应用仍按拼音排序</string>
+    <string name="drawer_search_pinyin_title">支持拼音首字母搜索</string>
+    <string name="drawer_search_pinyin_summary">抽屉搜索时按抽屉内应用的第一个字母匹配</string>
+
+    <string name="section_other">其他</string>
+    <string name="prestart_title">禁用应用预加载</string>
+    <string name="prestart_summary">阻止桌面在点击图标前预启动应用进程</string>
+    <string name="shortcut_manage_title">桌面快捷方式管理</string>
+    <string name="shortcut_manage_summary">打开系统隐藏的桌面快捷方式管理页面</string>
+    <string name="shortcut_manage_failed">未找到桌面快捷方式管理页面</string>
+
+    <string name="mode_toast">已切换为「%1$s」</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="db_surface">#F4F5F7</color>
+    <color name="db_card">#FFFFFF</color>
+    <color name="db_text_primary">#17181C</color>
+    <color name="db_text_secondary">#6B7280</color>
+    <color name="db_divider">#EDEEF2</color>
+
+    <color name="db_accent">#3B82F6</color>
+
+    <color name="db_ok">#2E9E5B</color>
+    <color name="db_ok_bg">#E7F6EC</color>
+    <color name="db_bad">#C0392B</color>
+    <color name="db_bad_bg">#FBEAE8</color>
+
+    <!-- 状态卡右侧 API 徽标 -->
+    <color name="db_badge_ok">#14532D</color>
+    <color name="db_badge_bad">#7F1D1D</color>
+
+    <color name="ic_launcher_background">#3B82F6</color>
+
+    <color name="db_switch_thumb">#FFFFFF</color>
+    <color name="db_switch_track_off">#C9CDD4</color>
+    <color name="db_radio_track">#C4C8D0</color>
+</resources>

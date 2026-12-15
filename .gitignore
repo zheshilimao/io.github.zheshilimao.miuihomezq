@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+.kotlin/
+build/
+app/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# 本机配置 / 签名口令，禁止入库
+local.properties
+signing.properties
+*.jks
+*.keystore
+*.p12
+
+# IDE
+.idea/
+*.iml
+*.hprof
+
+# 产物
+*.apk
+*.aab
+captures/
+
+# 系统
+.DS_Store
+Thumbs.db
+
